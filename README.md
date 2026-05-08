@@ -1,16 +1,15 @@
-# uts_2303310248_princepeter
+# FitFlow Timer
 
-A new Flutter project.
+Aplikasi timer olahraga simple pake Flutter.
 
-## Getting Started
+## Fitur
+- Countdown timer tiap olahraga
+- Auto next ke olahraga berikutnya  
+- Reset workout
+- Warna background ganti tiap olahraga
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Cara Jalanin
+1. `git clone https://github.com/Pitah/fitflow-timer.git`
+2. `cd fitflow-timer`
+3. `flutter pub get`
+4. `flutter run`
